@@ -7,6 +7,9 @@ authors:
     given-names: Saikat
     affiliation: "University of Southern California"
     orcid: "https://orcid.org/0009-0004-0669-2674"
+  - family-names: Levenson-Falk
+    given-names: Eli
+    affiliation: "University of Southern California"
   - name: "Levenson-Falk Lab"
 version: 1.0.0
 date-released: 2026-12-03

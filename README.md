@@ -332,7 +332,7 @@ If you use QuDeS in your work, please cite it. Citation metadata is available in
 
 ```bibtex
 @software{das_qudes_2026,
-  author  = {Das, Saikat and {Levenson-Falk Lab}},
+  author  = {Das, Saikat and Levenson-Falk, Eli and {Levenson-Falk Lab}},
   title   = {{QuDeS: Quantum Device Design \& Simulation}},
   year    = {2026},
   month   = {12},
